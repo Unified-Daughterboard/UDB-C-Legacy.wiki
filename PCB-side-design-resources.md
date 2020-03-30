@@ -7,7 +7,11 @@ One good option for testing and low quantity boards is the Sparkfun Qwiic cables
 Make sure that no components block the zone in front of the JST connector; this will risk the cable not fitting or the part(s) being destroyed when attaching the cable.  
 
 ## Connector part and pinout
-Use a 4 pin JST SH/SR series connector. A footprint can be found in my [random keyboard parts library](https://github.com/ai03-2725/random-keyboard-parts.pretty).  
+Use a 4 pin JST SH/SR series connector. The part number is SM04B-SRSS-TB(LF)(SN).  
+The part can be found from many sources, such as LCSC, Digikey, Mouser, and similar.  
+[Example](https://www.digikey.com/product-detail/en/jst-sales-america-inc/SM04B-SRSS-TB-LF-SN/455-1804-1-ND/926875)  
+
+A footprint can be found in my [random keyboard parts library](https://github.com/ai03-2725/random-keyboard-parts.pretty).  
 The pinout is as follows, viewed from the top of the connector.  
 
 ![Pinout](https://raw.githubusercontent.com/ai03-2725/Unified-Daughterboard/master/Design%20Resources/C3/Pinout-JST-4.jpg)  
