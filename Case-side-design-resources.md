@@ -3,8 +3,8 @@ The thickness of the daughterboard must be 1.6mm thick.
 
 Overall size is 18 x 16.5 mm, with screw holes placed 14 x 12.5 mm apart.  
 Corner radius is 2.0 mm.  
-![PCB dimens](https://i.imgur.com/XJz2vr6.png)  
 
+![PCB dimens](https://i.imgur.com/XJz2vr6.png)  
 Please allow for PCB manufacturing tolerances (i.e. 0.2-0.3mm) to fit against the case.  
 
 ## Screws and contact
