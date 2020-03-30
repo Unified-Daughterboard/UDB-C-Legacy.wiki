@@ -21,9 +21,19 @@ Also, allocate enough space for the cable to fit; for example, dig a channel fro
 
 ## Modelling
 A 3D STEP model of the daughterboard can be found [here](https://raw.githubusercontent.com/ai03-2725/Unified-Daughterboard/master/Design%20Resources/C3/Unified-Daughterboard.step).  
+Simply insert into your case model and align for easy dimension checking.  
 
 ## Example implementation model
 A 3D model of an example implementation can be found [here](https://raw.githubusercontent.com/ai03-2725/Unified-Daughterboard/master/Design%20Resources/C3/Example%20Implementation%20Model.step).  
+
+The example implementation without the daughterboard in place.  
+Lifted screw points allow case-to-db screw pad contact while having a gap to the rest of the PCB.  
+A cable channel exits from the JST connector area and stairsteps upwards after bending towards the mainboard connector.  
 ![Without board](https://i.imgur.com/obvphlE.png)  
+
+The example implementation with the daughterboard in place.  
 ![With board](https://i.imgur.com/RFIpL7N.png)  
+
+A cross-section showing the 1mm thick case wall and 0.25mm gap between the USB connector face and inner wall face.  
+As long as the total distance from the USB connector face to the exterior wall face does not exceed around 1.8mm, the implementation will work fine.  
 ![Cross section](https://i.imgur.com/EZK2PaZ.png)  
