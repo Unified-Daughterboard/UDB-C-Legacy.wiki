@@ -23,6 +23,7 @@ Also, allocate enough space for the cable to fit; for example, dig a channel fro
 A 3D STEP model of the daughterboard can be found [here](https://raw.githubusercontent.com/ai03-2725/Unified-Daughterboard/master/Design%20Resources/C3/Unified-Daughterboard.step).  
 
 ## Example implementation model
-
+A 3D model of an example implementation can be found [here](https://raw.githubusercontent.com/ai03-2725/Unified-Daughterboard/master/Design%20Resources/C3/Example%20Implementation%20Model.step).  
 ![Without board](https://i.imgur.com/obvphlE.png)  
-![With board](https://i.imgur.com/RFIpL7N.png)
+![With board](https://i.imgur.com/RFIpL7N.png)  
+![Cross section](https://i.imgur.com/EZK2PaZ.png)  
