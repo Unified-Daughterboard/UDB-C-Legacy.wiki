@@ -13,3 +13,16 @@ Head diameter should be less than or equal to 4mm.
 
 Lift the screw zones compared to the rest of the daughterboard area if using a metal chassis, so the metal case does not make flush contact against the entirety of the daughterboard.  
 Only the screws and screw pads should make direct contact against the case; failure to do so may result in short circuit, and will most definitely not put the EMI suppression and chassis grounding circuits into proper function.  
+
+## Cable considerations
+A one-to-one JST-SH 4 pin cable is used to connect the daughterboard to the mainboard.  
+Do make sure that there is enough clearance for the cable to insert into the port on both PCBs.  
+Also, allocate enough space for the cable to fit; for example, dig a channel from the daughterboard to the mainboard's connector for the cable to fit in.  
+
+## Modelling
+A 3D STEP model of the daughterboard can be found [here](https://raw.githubusercontent.com/ai03-2725/Unified-Daughterboard/master/Design%20Resources/C3/Unified-Daughterboard.step).  
+
+## Example implementation model
+
+![Without board](https://i.imgur.com/obvphlE.png)  
+![With board](https://i.imgur.com/RFIpL7N.png)
