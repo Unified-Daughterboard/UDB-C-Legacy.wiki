@@ -14,4 +14,4 @@ The pinout is as follows, viewed from the top of the connector.
 This pinout is identical on both the daughterboard side and mainboard side.
 
 ## Electrical considerations
-The JST SH/SR series are not rated for more than 1A@50V. There is a problem if 50V is coming out of the daughterboards anyways, but do not attempt to do ridiculous, dangerous things such as pulling 10A of current for RGB LEDs.  
+The JST SH/SR series are not rated for more than 1A@50V. There is a problem if 50V is coming out of the daughterboards anyways, but do not attempt to do ridiculous, dangerous things such as pulling 10A of current for RGB LEDs over the JST connection.  
