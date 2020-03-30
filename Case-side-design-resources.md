@@ -17,6 +17,10 @@ Only the screws and screw pads should make direct contact against the case; fail
 ## Cable considerations
 A one-to-one JST-SH 4 pin cable is used to connect the daughterboard to the mainboard.  
 Make sure that the cable is properly one-to-one; a cable which inverts the pinout will result in reverse voltage applied to the main PCB resulting in its destruction.  
+
+One good option for testing and low quantity boards is the Sparkfun Qwiic cables; these are confirmed functional and compatible with the Unified USB Daughterboard series.  
+Another good option is the [official JST cables from Digikey](https://www.digikey.com/catalog/en/partgroup/sr-series/61197).  
+
 Do make sure that there is enough clearance for the cable to insert into the port on both PCBs.  
 Also, allocate enough space for the cable to fit; for example, dig a channel from the daughterboard to the mainboard's connector for the cable to fit in.  
 
