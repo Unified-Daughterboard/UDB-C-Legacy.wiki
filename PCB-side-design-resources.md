@@ -4,7 +4,7 @@ Since the new C3 variant carries most necessary protections onboard, the main PC
 ## Cable considerations
 Make sure that the cable is properly one-to-one; a cable which inverts the pinout will result in reverse voltage applied to the main PCB resulting in its destruction.  
 One good option for testing and low quantity boards is the Sparkfun Qwiic cables; these are confirmed functional and compatible with the Unified USB Daughterboard series.  
-Another good option is the [official JST cables from Digikey](https://www.digikey.com/catalog/en/partgroup/sr-series/61197).  
+
 
 Make sure that no components block the zone in front of the JST connector; this will risk the cable not fitting or the part(s) being destroyed when attaching the cable.  
 
