@@ -12,7 +12,8 @@ Make sure that the cable is properly one-to-one; a cable which inverts the pinou
 ***
 
 One good option for testing and low quantity boards is the Sparkfun Qwiic cables; these are confirmed functional and compatible with the Unified USB Daughterboard series.  
-Digikey carries both the "correct" and "incorrect" variants of the JST cables in various lengths; before ordering, check the specification/drawing PDF for the item and verify that the cable is of the correct type. 
+Digikey carries both the "correct" and "incorrect" variants of the JST cables in various lengths; before ordering, check the specification/drawing PDF for the item and verify that the cable is of the correct type.  
+The correct type is the 4-wire variant of the "Socket to Socket, Reversed" type cables listed [here](https://www.digikey.com/catalog/en/partgroup/sr-series/61200?col=number-of-positions&mpart=A04SR04SR30K152A&vendor=455).  
 
 Make sure that no components block the zone in front of the JST connector; this will risk the cable not fitting or the part(s) being destroyed when attaching the cable.  
 
