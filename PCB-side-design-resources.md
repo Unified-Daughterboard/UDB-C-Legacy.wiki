@@ -1,3 +1,10 @@
+# WARNING
+  
+This wiki has been succeeded by a proper documentation site. Visit it [here](https://unified-daughterboard.github.io/).  
+**Content here is no longer maintained, and is out of date**. It remains solely for archiving reasons.  
+
+---
+
 ## Circuitry choices
 Since the new C3 variant carries most necessary protections onboard, the main PCB can be left fairly basic in terms of protection.  
 
