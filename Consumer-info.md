@@ -1,3 +1,10 @@
+# WARNING
+  
+This wiki has been succeeded by a proper documentation site. Visit it [here](https://unified-daughterboard.github.io/).  
+**Content here is no longer maintained, and is out of date**. It remains solely for archiving reasons.  
+
+---
+
 ## Buying replacement daughterboards
 If a daughterboard breaks, it can be replaced with any of the C series.  
 It is not recommended to go backwards in numbering; i.e. do not downgrade from a C3 to C1 if the board came with a C3. However, it will still function normally (just be careful not to zap the board with too much static or whatnot).  
