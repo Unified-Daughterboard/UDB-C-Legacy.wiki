@@ -1,3 +1,10 @@
+# WARNING
+  
+This wiki has been succeeded by a proper documentation site. Visit it [here](https://unified-daughterboard.github.io/).  
+**Content here is no longer maintained, and is out of date**. It remains solely for archiving reasons.  
+
+---
+
 ## Production spec
 The daughterboard thickness should be 1.6mm.  
 Soldermask color, FR4 substrate color, silkscreen color, copper finish color can be chosen at will.  
