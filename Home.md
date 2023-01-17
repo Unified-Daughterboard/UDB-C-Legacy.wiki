@@ -1,6 +1,8 @@
 # WARNING
+  
 This wiki has been succeeded by a proper documentation site. Visit it [here](https://unified-daughterboard.github.io/).  
 **Content here is no longer maintained, and is out of date**. It remains solely for archiving reasons.  
+
 ---
 
 # Unified Daughterboard Designer Resources
